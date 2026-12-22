@@ -39,9 +39,16 @@ if ($DeployBranch) {
     if (-not $RemoteUrl) {
         throw "Aucun remote Git 'origin' configuré. Ajoutez votre dépôt GitHub puis relancez."
     }
+    $GitUserName = git config --get user.name
+    $GitUserEmail = git config --get user.email
+    if (-not $GitUserName) { $GitUserName = "D4-ML Deploy" }
+    if (-not $GitUserEmail) { $GitUserEmail = "deploy@d4-ml.local" }
     Push-Location $DistDir
     if (Test-Path ".git") { Remove-Item -Recurse -Force ".git" }
     git init -b gh-pages
+    git config user.name $GitUserName
+    git config user.email $GitUserEmail
+    New-Item -ItemType File -Path ".nojekyll" -Force | Out-Null
     git add -A
     git commit -m "Deploy D4-ML catalog $(Get-Date -Format 'yyyy-MM-dd HH:mm')"
     git remote add origin $RemoteUrl
