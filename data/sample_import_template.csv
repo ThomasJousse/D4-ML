@@ -1,0 +1,5 @@
+model_code;article_code;ean;name;brand;category;subcategory;price;old_price;seller;size;color;weight;description;spec_taille_roue;spec_transmission;spec_freinage;compatible_codes
+8607120;4291102;3608439521028;VTT Randonnée EXPL 540 29" Bleu;ROCKRIDER;Vélos;VTT Randonnée;749.99;799.99;Decathlon;M;Bleu / Noir;13.3 kg;VTT 29 pouces fourche air 120mm monoplateau 10v;29";1x10v;Disque hydraulique;8325111,8640215,8311102
+8607120;4291103;3608439521035;VTT Randonnée EXPL 540 29" Bleu;ROCKRIDER;Vélos;VTT Randonnée;749.99;799.99;Decathlon;L;Bleu / Noir;13.6 kg;VTT 29 pouces fourche air 120mm monoplateau 10v;29";1x10v;Disque hydraulique;8325111,8640215,8311102
+8325111;1849302;3608439325111;Plaquettes Frein Shimano B05S / Tektro;BTWIN;Pièces détachées;Freinage;9.99;;Decathlon;1 paire;Résine;24 g;Plaquettes organiques universelles Shimano/Tektro;;;;8607120
+9999999;9999001;3600000000001;Produit Vendeur Tiers Marketplace (ignoré auto);AUTRE;Vélos;VTT;499.00;;VendeurTiersMP;M;Noir;15 kg;Doit être exclu par le filtre Decathlon-only;;;;

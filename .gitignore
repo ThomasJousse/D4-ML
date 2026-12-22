@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Vite
+app/node_modules/
+app/dist/
+*.log
+
+# Local working data & raw exports (keep demo & generated catalog cleanly controlled)
+data/source/*
+!data/source/.gitkeep
+data/history/*
+!data/history/.gitkeep
+data/cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
